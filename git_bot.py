@@ -1,5 +1,6 @@
 # github commit bot
 
+import utils.session
 from git import Repo
 from os import urandom
 from datetime import datetime
